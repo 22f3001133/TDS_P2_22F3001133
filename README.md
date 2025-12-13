@@ -1,24 +1,8 @@
 # 🚀 LLM Quiz Solver – Autonomous Multi-Step Agent for IITM TDS Project
 
-<div align="center">
-
-![Status](https://img.shields.io/badge/Status-Production%20Ready-brightgreen?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121212?style=for-the-badge)
-
-<img src="https://github.com/user-attachments/assets/3ac9dd9c-2581-404c-ba16-98295a054008" width="100%">
-
-
-
 
 ### 🤖 An intelligent, end-to-end autonomous agent that solves the **IIT Madras TDS: Tools in Data Science – LLM Analysis Quiz Project**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayusman-samasi/)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Hariswar8018)
-
-</div>
 
 ---
 
@@ -183,8 +167,8 @@ LLM-Quiz-Solver-Enhanced/
 #### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/Hariswar8018/LLM-Quiz-Solver-Enhanced.git
-cd LLM-Quiz-Solver-Enhanced
+git clone https://github.com/22f3001133/TDS_P2_22F3001133
+cd TDS_P2_22F3001133
 ```
 
 #### 2️⃣ Install Dependencies
@@ -510,7 +494,7 @@ We welcome contributions! Here's how you can help:
 ```
 MIT License
 
-Copyright (c) 2025 Ayusman Samasi (Hariswar)
+Copyright (c) 2025 Sweta Priya
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -537,13 +521,9 @@ SOFTWARE.
 
 <div align="center">
 
-### **Ayusman Samasi (Hariswar)**
+### **Sweta Priya**
 
 🎓 **IIT Madras** — Tools in Data Science (TDS) Project 2025
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ayusman-samasi/)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-100000?style=for-the-badge&logo=github)](https://github.com/Hariswar8018)
-[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hariswar8018@gmail.com)
 
 </div>
 
@@ -558,17 +538,6 @@ SOFTWARE.
 It can **scrape**, **compute**, **analyze**, **visualize**, and **submit answers** — **all without user intervention**.
 
 ### 🚀 Fully working, tested, and evaluation-ready!
-
-[![Made with ❤️](https://img.shields.io/badge/Made%20with-❤️-red?style=for-the-badge)](https://github.com/Hariswar8018)
-[![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python)](https://www.python.org/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com/)
-[![Docker](https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker)](https://www.docker.com/)
-
----
-
-### ⭐ If you find this project helpful, please consider giving it a star!
-
-### 🐛 Found a bug? Have a feature request? [Open an issue!](https://github.com/Hariswar8018/LLM-Quiz-Solver-Enhanced/issues)
 
 ---
 
